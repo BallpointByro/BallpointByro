@@ -18,7 +18,9 @@ It all started with an addiction to [scratch](https://scratch.mit.edu/users/Ball
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 
 My Stats on Github:
-[![BallpointByro's GitHub stats](https://github-readme-stats-ivory-nine-61.vercel.app/api?username=BallpointByro&show_icons=true)](https://github.com/BallpointByro)
+<br>
+[![BallpointByro's GitHub stats](https://github-readme-stats-ivory-nine-61.vercel.app/api?username=BallpointByro&show_icons=true)](https://github.com/BallpointByro)]
+<br>
 <sub>(allegedly)</sub>
 
 ### Want to contact me?
