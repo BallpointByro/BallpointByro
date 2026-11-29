@@ -21,11 +21,10 @@ Join it here: https://discord.gg/YRWUYsEVnE
 ## About me
 I am the lead programmer for my robotics club (also the president). I work on CachyOS Cosmic, using Godot 4, Zed, and Aseprite. I have a *mild* [spotify](https://open.spotify.com/user/31jfslh7ya64j7bzdukbfpytdnby?si=f633a7f5baf14cfe) addiction. 
 
-### Currently Reading: How AI thinks by Nigel Toon
+### Currently Reading: How AI Thinks by Nigel Toon
 Not the best book, but it explains key concepts and the buildup to AI very well!
 ### Currently Playing: No Man's Sky & Aniimo
-Nothing to be said there. Just good. Plain old good.
-(OMGOMG OGMGOMGOGMOGMG I LOVE NMS!!!!!)
+Both terrific games. I am also mining out a whole chunk and building a whole fantasy village in the bottom on Minecraft  
 
 ![Inkscape](https://img.shields.io/badge/Inkscape-e0e0e0?style=for-the-badge&logo=inkscape&logoColor=080A13)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
