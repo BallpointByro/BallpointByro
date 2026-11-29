@@ -14,6 +14,13 @@ It all started with an addiction to [scratch](https://scratch.mit.edu/users/Ball
 - Hoping to learn more of the C Family in the future.
 - Rust (for the [Doa](https://github.com/BallpointByro/Doa) project)
 
+![Inkscape](https://img.shields.io/badge/Inkscape-e0e0e0?style=for-the-badge&logo=inkscape&logoColor=080A13)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+
+My Stats on Github:
+[![BallpointByro's GitHub stats](https://github-readme-stats-ivory-nine-61.vercel.app/api?username=BallpointByro&show_icons=true)](https://github.com/BallpointByro)
+<sub>(allegedly)</sub>
+
 ### Want to contact me?
 I have a discord server, made just for things like this!
 Join it here: https://discord.gg/YRWUYsEVnE
@@ -26,5 +33,3 @@ Not the best book, but it explains key concepts and the buildup to AI very well!
 ### Currently Playing: No Man's Sky & Aniimo
 Both terrific games. I am also mining out a whole chunk and building a whole fantasy village in the bottom on Minecraft  
 
-![Inkscape](https://img.shields.io/badge/Inkscape-e0e0e0?style=for-the-badge&logo=inkscape&logoColor=080A13)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
