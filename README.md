@@ -19,7 +19,7 @@ It all started with an addiction to [scratch](https://scratch.mit.edu/users/Ball
 
 My Stats on Github:
 <br>
-[![BallpointByro's GitHub stats](https://github-readme-stats-ivory-nine-61.vercel.app/api?username=BallpointByro&show_icons=true)](https://github.com/BallpointByro)]
+[![BallpointByro's GitHub stats](https://github-readme-stats-ivory-nine-61.vercel.app/api?username=BallpointByro&show_icons=true)](https://github.com/BallpointByro)
 <br>
 <sub>(allegedly)</sub>
 
@@ -33,5 +33,5 @@ I am the lead programmer for my robotics club (also the president). I work on Ca
 ### Currently Reading: How AI Thinks by Nigel Toon
 Not the best book, but it explains key concepts and the buildup to AI very well!
 ### Currently Playing: No Man's Sky & Aniimo
-Both terrific games. I am also mining out a whole chunk and building a whole fantasy village in the bottom on Minecraft  
+Both terrific games. I am also mining out a whole chunk and building a whole fantasy village at the bottom of it on Minecraft Java
 
