@@ -12,7 +12,7 @@ It all started with an addiction to [scratch](https://scratch.mit.edu/users/Ball
 - Java (FTC/Qualcomm Package) 
 - GDScript
 - Hoping to learn more of the C Family in the future.
-- Rust (for the [Doa](https://github.com/BallpointByro/Doa) project)
+- Rust (for the Doa [Frontend](https://github.com/BallpointByro/Doa-Frontend) and [Backend](https://github.com/BallpointByro/Doa-Backend) project)
 
 ![Inkscape](https://img.shields.io/badge/Inkscape-e0e0e0?style=for-the-badge&logo=inkscape&logoColor=080A13)
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
