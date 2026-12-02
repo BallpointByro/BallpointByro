@@ -12,5 +12,5 @@ I am currently building my own discord clone, called Doa. You can see the [Front
 [spotify](https://open.spotify.com/user/31jfslh7ya64j7bzdukbfpytdnby?si=f633a7f5baf14cfe)
 
 ## My Github Stats
-![BallpointByro's GitHub stats](https://github-readme-stats-ivory-nine-61.vercel.app/api?username=BallpointByro&show_icons=true)](https://github.com/BallpointByro)
+![BallpointByro's GitHub stats](https://github-readme-stats-ivory-nine-61.vercel.app/api?username=BallpointByro&show_icons=true)
 <sub>alledgedly</sub>
