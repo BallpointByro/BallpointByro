@@ -13,4 +13,5 @@ I am currently building my own discord clone, called Doa. You can see the [Front
 
 ## My Github Stats
 ![BallpointByro's GitHub stats](https://github-readme-stats-ivory-nine-61.vercel.app/api?username=BallpointByro&show_icons=true)
-<sub>alledgedly</sub>
+<br />
+<sub>allegedly</sub>
