@@ -9,9 +9,11 @@ I am Byro, a programming and linux (CachyOS Cosmic) enthusiast. I am the preside
 I am currently building my own discord clone, called Doa. You can see the [Frontend](https://github.com/BallpointByro/Doa-Frontend) and [Backend](https://github.com/BallpointByro/Doa-Backend) project) here.
 
 ## My Spotify
-[spotify](https://open.spotify.com/user/31jfslh7ya64j7bzdukbfpytdnby?si=f633a7f5baf14cfe)
+I also have a [spotify](https://open.spotify.com/user/31jfslh7ya64j7bzdukbfpytdnby?si=f633a7f5baf14cfe) which I listen too a *tad* too much
 
 ## My Github Stats
 ![BallpointByro's GitHub stats](https://github-readme-stats-ivory-nine-61.vercel.app/api?username=BallpointByro&show_icons=true)
 <br />
 <sub>allegedly</sub>
+
+###Advent of Code Solutions [here](https://github.com/BallpointByro/Advent-of-Code)
