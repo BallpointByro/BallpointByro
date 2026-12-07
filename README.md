@@ -4,7 +4,7 @@
 
 
 ## Haiiii 👋
-I am Byro, a programming and linux (CachyOS Cosmic) enthusiast. I am the president and lead programmer for [Holmfirth High Robotics](https://github.com/HolmfirthHighRobotics). I began programming on [scratch](https://scratch.mit.edu/users/BallpointByro/) and it sort of turned into an addiction from there. I now program in Python, C++ and Rust. You can contact me on my [Discord](https://discord.gg/YRWUYsEVnE).
+I am Ema, a programming and linux (CachyOS Cosmic Hyprland) enthusiast. I am the president and lead programmer for [Holmfirth High Robotics](https://github.com/HolmfirthHighRobotics). I began programming on [scratch](https://scratch.mit.edu/users/BallpointByro/) and it sort of turned into an addiction from there. I now program in Python, C++ and Rust. You can contact me on my [Discord](https://discord.gg/YRWUYsEVnE).
 <br />
 I am currently building my own discord clone, called Doa. You can see the [Frontend](https://github.com/BallpointByro/Doa-Frontend) and [Backend](https://github.com/BallpointByro/Doa-Backend) project) here.
 <br />
