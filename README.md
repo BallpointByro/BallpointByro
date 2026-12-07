@@ -22,6 +22,6 @@ I also have a [spotify](https://open.spotify.com/user/31jfslh7ya64j7bzdukbfpytdn
 
 ## Contact me
 I have a discord, which is open for those who wish to ask me questions. I am sometimes open to friends.
-Add me! `ballpointbyro`. If you are wanting to speak to Jeremy, you can join the Jeremy Fan Club [here](https://discord.gg/FJUkX66yVA)
+Add me! `ballpointbyro`. If you are wanting to speak to Jeremy, you can join the Jeremy Fan Club [here](https://discord.gg/FJUkX66yVA).
 
 # Bye 👋
