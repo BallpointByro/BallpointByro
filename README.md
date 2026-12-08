@@ -12,6 +12,7 @@ Given that I am in the midst of doing my GCSEs, you can also see my flashcard pr
 
 ## My Spotify
 I also have a [spotify](https://open.spotify.com/user/31jfslh7ya64j7bzdukbfpytdnby?si=f633a7f5baf14cfe) which I listen too a *tad* too much. <br />
+What I'm currently listening to: <br />
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31jfslh7ya64j7bzdukbfpytdnby&cover_image=true&theme=compact&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=31jfslh7ya64j7bzdukbfpytdnby&redirect=true)
 
 ## My Github Stats
