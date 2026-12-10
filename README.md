@@ -23,7 +23,7 @@ What I'm currently listening to: <br />
 ### Advent of Code Solutions [here](https://github.com/BallpointByro/Advent-of-Code)
 
 ## Contact me
-I have a discord, which is open for those who wish to ask me questions. I am sometimes open to friends.
+I have a discord, which is open for those who wish to ask me questions. I am sometimes open to friend requests.
 Add me! `ballpointbyro`. If you are wanting to speak to Jeremy, you can join the Jeremy Fan Club [here](https://discord.gg/FJUkX66yVA).
 
 # Bye 👋
