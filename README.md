@@ -10,6 +10,15 @@ I am currently building my own discord clone, called Doa. You can see the [Front
 <br />
 Given that I am in the midst of doing my GCSEs, you can also see my flashcard program that I use for revision, it is very useful! See so [here](https://github.com/BallpointByro/Flashed).
 
+## My GCSE Options
+I am due to take my GCSE Exams in 2028, here is what I have chosen:
+- Computer Science (EBacc)
+- Business Studies
+- Graphic Design
+- Photography
+- Triple Science (Physics, Biology & Chemistry)
+I believe these options give me the best chance of a future career in the IT (hopefully software development) field.
+
 ## My Spotify
 I also have a [spotify](https://open.spotify.com/user/31jfslh7ya64j7bzdukbfpytdnby?si=f633a7f5baf14cfe) which I listen too a *tad* too much. <br />
 What I'm currently listening to: <br />
